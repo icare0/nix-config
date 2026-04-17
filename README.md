@@ -108,10 +108,13 @@ See [./agents](./agents) for my reusable cross-project agent files and installer
 > [ryan4yin/nix-secrets](https://github.com/ryan4yin/nix-config/tree/main/secrets) to deploy. You
 > may use this repo as a reference to build your own configuration.
 
-For NixOS:
+For NixOS Desktop PC:
 
-> To deploy this flake from NixOS's official ISO image (purest installation method), please refer to
-> [./nixos-installer/](./nixos-installer/)
+> To install and deploy this flake on a new Desktop PC from NixOS's official ISO image (purest
+> installation method), please refer to the detailed instructions in
+> [./nixos-installer/README.md](./nixos-installer/README.md).
+
+For an existing NixOS system:
 
 ```bash
 # deploy one of the configuration based on the hostname
