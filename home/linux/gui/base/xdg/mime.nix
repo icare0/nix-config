@@ -23,10 +23,15 @@
           "code.desktop"
           "code-insiders.desktop"
         ];
+        pdf = [
+          "org.pwmt.zathura.desktop"
+          "org.gnome.Evince.desktop"
+          "sioyek.desktop"
+        ];
       in
       {
         "application/json" = browser;
-        "application/pdf" = browser; # TODO: pdf viewer
+        "application/pdf" = pdf;
 
         "text/html" = browser;
         "text/xml" = browser;
