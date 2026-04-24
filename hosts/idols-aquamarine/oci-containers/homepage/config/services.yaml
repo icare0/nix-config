@@ -73,25 +73,3 @@
         href: "https://transmission.writefor.fun/"
         description: Transmission BitTorrent client
         siteMonitor: "https://transmission.writefor.fun/"
-# - Kubernetes Monitoring:
-#     # TODO: Update this
-#     - Emby:
-#       icon: emby.png
-#       href: "http://emby.home/"
-#       description: Media server
-#       namespace: media # The kubernetes namespace the app resides in
-#       app: emby # The name of the deployed app
-#
-#     - Element Chat:
-#         icon: matrix-light.png
-#         href: https://chat.example.com
-#         description: Matrix Synapse Powered Chat
-#         app: matrix-element
-#         namespace: comms
-#         pod-selector: >-
-#           app.kubernetes.io/instance in (
-#               matrix-element,
-#               matrix-media-repo,
-#               matrix-media-repo-postgresql,
-#               matrix-synapse
-#           )
