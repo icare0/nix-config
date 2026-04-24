@@ -163,9 +163,10 @@ end
 -- # Functional
 map = function (t, ...)
   local ta = {}
+  local funcs = {...}
   for k,v in pairs(t) do
     local tmp = v
-    for _,f in pairs({...}) do tmp = f(tmp) end
+    for _,f in pairs(funcs) do tmp = f(tmp) end
     ta[k] = tmp
   end
   return ta
@@ -174,9 +175,10 @@ end
 filter = function (t, ...)
   local ta = {}
   local i = 1
+  local funcs = {...}
   for k,v in pairs(t) do
     local erase = false
-    for _,f in pairs({...}) do
+    for _,f in pairs(funcs) do
       if not f(v) then
         erase = true
         break
