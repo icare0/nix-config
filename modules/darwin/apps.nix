@@ -18,8 +18,6 @@
 #        1. right click on the running app's icon in Dock, select "Options" -> "Show in Finder" and delete it
 #    4. hold down the Option key, a `x` button will appear on the icon, click it to remove the icon
 #
-# TODO Fell free to modify this file to fit your needs.
-#
 ##########################################################################
 let
   # Homebrew Mirror
@@ -65,11 +63,11 @@ in
   #
   # Related Discussion: https://discourse.nixos.org/t/darwin-again/29331
   environment.systemPackages = with pkgs; [
-    neovim
     git
-    nushell # my custom shell
     gnugrep # replacee macos's grep
     gnutar # replacee macos's tar
+    neovim
+    nushell # my custom shell
   ];
   environment.variables = {
     # Fix https://github.com/LnL7/nix-darwin/wiki/Terminfo-issues
@@ -117,11 +115,11 @@ in
 
     brews = [
       # `brew install`
-      "wget" # download tool
-      "curl" # no not install curl via nixpkgs, it's not working well on macOS!
       "aria2" # download tool
-      "wireguard-tools" # wireguard
       "container" # https://github.com/apple/container
+      "curl" # no not install curl via nixpkgs, it's not working well on macOS!
+      "wget" # download tool
+      "wireguard-tools" # wireguard
 
       # Usage:
       #  https://github.com/tailscale/tailscale/wiki/Tailscaled-on-macOS#run-the-tailscaled-daemon
@@ -149,15 +147,15 @@ in
 
     # `brew install --cask`
     casks = [
-      "squirrel-app" # input method for Chinese, rime-squirrel
       "firefox"
       "google-chrome"
+      "squirrel-app" # input method for Chinese, rime-squirrel
 
       # code editor
       "visual-studio-code"
 
-      "nikitabobko/tap/aerospace" # an i3-like tiling window manager for macOS
       "ghostty" # terminal emulator
+      "nikitabobko/tap/aerospace" # an i3-like tiling window manager for macOS
 
       # container & vm
       "utm" # vm
@@ -172,32 +170,32 @@ in
       "lm-studio"
 
       # IM & audio & remote desktop & meeting
-      "telegram"
       "qq"
       "qqmusic"
+      "telegram"
       # "discord" # update too frequently, use the web version instead
-      # "windows-app"
       # "moonlight" # remote desktop client
       # "rustdesk" # meeting
       # "tencent-meeting"
+      # "windows-app"
       "zoom" # meeting
 
       # Misc
+      "blender@lts" # 3D creation suite
+      "clash-verge-rev" # the same as mihomo-party
       "iina" # video player
+      "neteasemusic" # music
       "stats" # beautiful system status monitor in menu bar
 
       # "reaper"  # audio editor
       # "tencent-lemon" # macOS cleaner
-      "neteasemusic" # music
-      "blender@lts" # 3D creation suite
-      "clash-verge-rev" # the same as mihomo-party
 
       # Development
-      "mitmproxy" # HTTP/HTTPS traffic inspector
       "insomnia" # REST client
+      "miniforge" # Miniconda's community-driven distribution
+      "mitmproxy" # HTTP/HTTPS traffic inspector
       "wireshark-app" # network analyzer
       # "google-cloud-sdk" # Google Cloud SDK
-      "miniforge" # Miniconda's community-driven distribution
 
       # Setup macfuse: https://github.com/macfuse/macfuse/wiki/Getting-Started
       "macfuse" # for rclone to mount a fuse filesystem
